@@ -1,0 +1,44 @@
+Projectiles: {
+	PichnykProjectile.DisplayName: Pichnyk Projectile
+	KhukhaProjectile.DisplayName: Khukha Projectile
+	SaberSwing.DisplayName: Saber Swing
+	IchorSwordShot.DisplayName: Ichor Sword Shot
+	BartkaShot.DisplayName: Bartka Shot
+	BartkaProjecttile.DisplayName: Bartka Projecttile
+}
+
+NPCs.Zlyden.DisplayName: Zlyden
+
+Items: {
+	Jaw_of_zlyden: {
+		Tooltip: ""
+		DisplayName: Jaw_of_zlyden
+	}
+
+	SerdyukZhupan: {
+		Tooltip: ""
+		DisplayName: Serdyuk Zhupan
+	}
+
+	SerdyukKuchma: {
+		Tooltip: ""
+		DisplayName: Serdyuk Kuchma
+	}
+
+	DruzhynaHelmet: {
+		Tooltip: ""
+		DisplayName: Druzhyna Helmet
+	}
+}
+
+Buffs: {
+	PichnykBuff: {
+		Description: Mods.Herts.Buffs.PichnykBuff.Description
+		DisplayName: Pichnyk Buff
+	}
+
+	KhukhaBuff: {
+		Description: Mods.Herts.Buffs.KhukhaBuff.Description
+		DisplayName: Khukha Buff
+	}
+}
