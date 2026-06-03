@@ -29,6 +29,76 @@ Items: {
 		Tooltip: ""
 		DisplayName: Druzhyna Helmet
 	}
+
+	HetmanInSunsetPainting: {
+		DisplayName: Hetman In Sunset Painting
+		Tooltip: ""
+	}
+
+	GoldBartka: {
+		DisplayName: Gold Bartka
+		Tooltip: ""
+	}
+
+	IronBartka: {
+		DisplayName: Iron Bartka
+		Tooltip: ""
+	}
+
+	PlatinumBartka: {
+		DisplayName: Platinum Bartka
+		Tooltip: ""
+	}
+
+	GoldPirnach: {
+		DisplayName: Gold Pirnach
+		Tooltip: ""
+	}
+
+	IchorSword: {
+		DisplayName: Ichor Sword
+		Tooltip: ""
+	}
+
+	IronSaber: {
+		DisplayName: Iron Saber
+		Tooltip: ""
+	}
+
+	PlatinumPirnach: {
+		DisplayName: Platinum Pirnach
+		Tooltip: ""
+	}
+
+	GoldRifle: {
+		DisplayName: Gold Rifle
+		Tooltip: ""
+	}
+
+	IronArquebus: {
+		DisplayName: Iron Arquebus
+		Tooltip: ""
+	}
+
+	PlatinumRifle: {
+		DisplayName: Platinum Rifle
+		Tooltip: ""
+	}
+
+	GoldStaffOfPichnyks: {
+		DisplayName: Gold Staff Of Pichnyks
+		Tooltip: ""
+	}
+
+	PlatinumStaffOfPichnyks: {
+		DisplayName: Platinum Staff Of Pichnyks
+		Tooltip: ""
+	}
+
+	StaffOfKhukhas: {
+		DisplayName: Staff Of Khukhas
+		Tooltip: ""
+	}
 }
 
 Buffs: {
